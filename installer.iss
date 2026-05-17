@@ -19,6 +19,7 @@ Source: "sounds\*"; DestDir: "{app}\sounds"; Flags: ignoreversion recursesubdirs
 Name: "{userstartup}\Sound Hotkey"; Filename: "{app}\SoundHotkey.exe"; WorkingDir: "{app}"
 Name: "{userdesktop}\Sound Hotkey"; Filename: "{app}\SoundHotkey.exe"; WorkingDir: "{app}"
 Name: "{group}\Sound Hotkey"; Filename: "{app}\SoundHotkey.exe"; WorkingDir: "{app}"
+Name: "{group}\Open Sound Folder"; Filename: "{app}"
 Name: "{group}\Uninstall Sound Hotkey"; Filename: "{uninstallexe}"
 
 [Run]
