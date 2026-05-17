@@ -1,0 +1,16 @@
+# Build outputs
+Output/
+*.exe
+
+# AutoHotkey compiled artifacts
+*.bin
+
+# Windows junk
+Thumbs.db
+Desktop.ini
+
+# Editor junk
+.vscode/
+.idea/
+
+src/sounds/*
